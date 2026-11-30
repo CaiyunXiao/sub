@@ -5,19 +5,19 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xiaohe
-  server: 172.66.44.211
+  server: 172.64.146.66
   port: 443
   udp: true
   type: vless
-  uuid: 92bc7ca2-cc42-4894-aea9-a0c3907b2dd6
+  uuid: 53580685-9d8b-42ca-9b84-c93765d9b952
   tls: true
-  servername: audit-opt-roommate-trademarks.trycloudflare.com
+  servername: institutes-creativity-cards-affairs.trycloudflare.com
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /vl-92bc7ca2
+    path: /vl-53580685
     headers:
-      Host: audit-opt-roommate-trademarks.trycloudflare.com
+      Host: institutes-creativity-cards-affairs.trycloudflare.com
 proxy-groups:
 - name: PROXIES
   type: select

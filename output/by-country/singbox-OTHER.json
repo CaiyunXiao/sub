@@ -6,19 +6,19 @@
     {
       "type": "vless",
       "tag": "🌐 其他地区 (Other) 01 - xiaohe",
-      "server": "172.66.44.211",
+      "server": "172.64.146.66",
       "server_port": 443,
-      "uuid": "92bc7ca2-cc42-4894-aea9-a0c3907b2dd6",
+      "uuid": "53580685-9d8b-42ca-9b84-c93765d9b952",
       "tls": {
         "enabled": true,
-        "server_name": "audit-opt-roommate-trademarks.trycloudflare.com",
+        "server_name": "institutes-creativity-cards-affairs.trycloudflare.com",
         "insecure": true
       },
       "transport": {
         "type": "ws",
-        "path": "/vl-92bc7ca2",
+        "path": "/vl-53580685",
         "headers": {
-          "Host": "audit-opt-roommate-trademarks.trycloudflare.com"
+          "Host": "institutes-creativity-cards-affairs.trycloudflare.com"
         }
       }
     },

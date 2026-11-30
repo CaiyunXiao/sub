@@ -23,20 +23,20 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇦🇹 奥地利 (Austria) 03 - xiaohe
-  server: ancient-haze-d203.vpnetwork3567.workers.dev
+  server: 152.53.173.152
   port: 443
   udp: true
   type: vless
-  uuid: 963A4918-A630-29DA-A873-093CDF8AD784
+  uuid: 179b1898-1662-4085-907c-8717de536f2b
   tls: true
-  servername: ancient-haze-d203.vpnetwork3567.workers.dev
+  servername: xray-vless-179b-farham4377.xhostd.app
   skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /
+    path: /vless
     headers:
-      Host: ancient-haze-d203.vpnetwork3567.workers.dev
+      Host: xray-vless-179b-farham4377.xhostd.app
 proxy-groups:
 - name: PROXIES
   type: select
