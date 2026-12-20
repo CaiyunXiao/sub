@@ -34,7 +34,7 @@ proxies:
   type: trojan
   password: UX82473651
   sni: liked-doe.otter826.click
-  skip-cert-verify: false
+  skip-cert-verify: true
 - name: 🇦🇺 澳大利亚 (Australia) 05 - xiaohe
   server: 158.173.18.208
   port: 1270
